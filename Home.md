@@ -22,6 +22,21 @@ I think this would been a nice Synth and was a Work for four Days.
 I hope anybody would love to play a little bit with this Synth.
 
 
-
+SuperCollider
+Synthesizer
+Paradigms of Synthesizers
+How to Present a Synthesizer
+SynthDef
+Sound Files
+Sound File Synthesizers
+BufPlay
+Subtractive Synthese
+Overtones
+Frequency
+Additive Synthesis
+Mixing
+Famous Subtractive Synthesizers
+Famous Additive Synthesizers
+Famous Samplers
 
 
