@@ -84,15 +84,87 @@ https://mixkit.co/free-sound-effects/
 
 https://app.soundstripe.com/sfx
 
+https://en.wikipedia.org/wiki/Audio_file_format
 
+https://www.easytechjunkie.com/what-are-audio-files.htm
 
-Sound File Synthesizers
-BufPlay
-Subtractive Synthese
-Overtones
-Frequency
-Additive Synthesis
-Mixing
+## Sampler
+https://en.wikipedia.org/wiki/Sampler_(musical_instrument)
+
+https://120years.net/wordpress/musys-and-mouse-audio-synthesis-language-peter-grogono-untied-kingdom-1965/
+
+https://flypaper.soundfly.com/produce/a-brief-introduction-to-samplers/
+
+https://www.merriam-webster.com/dictionary/sampler
+
+https://www.youtube.com/watch?v=Y7fJhIEdNes
+
+## SuperCollider BufPlay
+https://doc.sccode.org/Tutorials/Mark_Polishook_tutorial/16_Playbuf.html
+
+https://doc.sccode.org/Classes/PlayBuf.html
+
+https://doc.sccode.org/Tutorials/A-Practical-Guide/PG_Cookbook05_Using_Samples.html
+
+https://www.youtube.com/watch?v=cMobYdvTrJ0
+
+https://www.youtube.com/watch?v=9oHbGCL7--4
+
+## Subtractive Syntheses
+https://en.wikipedia.org/wiki/Subtractive_synthesis
+
+https://www.roland.com/uk/blog/guide-to-subtractive-synthesis
+
+https://blog.landr.com/subtractive-synthesis/
+
+https://www.edmprod.com/subtractive-synthesis/
+
+https://www.musicianonamission.com/subtractive-synthesis/
+
+## Overtones
+https://en.wikipedia.org/wiki/Overtone
+
+http://www.sengpielaudio.com/calculator-harmonics.htm
+
+https://www.learner.org/series/exploring-the-world-of-music/timbre-the-color-of-music/
+
+https://www.britannica.com/science/overtone
+
+https://www.youtube.com/watch?v=NBpVuemJl5c
+
+## Frequency
+https://en.wikipedia.org/wiki/Frequency
+
+https://www.qrg.northwestern.edu/projects/vss/docs/communications/1-what-is-frequency.html
+
+https://www.britannica.com/science/frequency-physics
+
+https://www.physicsclassroom.com/class/waves/Lesson-2/Frequency-and-Period-of-a-Wave
+
+https://www.youtube.com/watch?v=Axx8WfxQDkk
+
+## Additive Synthesis
+https://en.wikipedia.org/wiki/Additive_synthesis
+
+https://www.musicradar.com/news/what-is-additive-synthesis
+
+https://support.apple.com/guide/logicpro/additive-synthesis-lgsife419a84/mac
+
+https://www.youtube.com/watch?v=wGkdb6YlLgg
+
+https://www.youtube.com/watch?v=xrjr752uJKI
+
+## Mixing
+https://en.wikipedia.org/wiki/Audio_mixing
+
+https://www.studiobinder.com/blog/sound-editing-vs-sound-mixing/
+
+https://online.berklee.edu/takenote/mixing-music-what-is-sound-audio-mixing/
+
+https://wave-akademie.de/weiterbildung/WB1013/audio-mixing
+
+https://www.youtube.com/watch?v=vM8ZLB_KxSs
+
 Famous Subtractive Synthesizers
 Famous Additive Synthesizers
 Famous Samplers
