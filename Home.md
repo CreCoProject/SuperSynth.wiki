@@ -165,8 +165,33 @@ https://wave-akademie.de/weiterbildung/WB1013/audio-mixing
 
 https://www.youtube.com/watch?v=vM8ZLB_KxSs
 
-Famous Subtractive Synthesizers
-Famous Additive Synthesizers
-Famous Samplers
+## Famous Subtractive Synthesizers
+https://musictech.com/guides/buyers-guide/the-best-subtractive-synths/
+
+https://integraudio.com/12-best-subtractive-synth-plugins/
 
 
+
+## Famous Additive Synthesizers
+
+https://www.musicindustryhowto.com/additive-synth-vst-plugins/
+
+https://www.musicianonamission.com/additive-synthesis-subtractive-synthesis/
+
+https://gearspace.com/board/electronic-music-instruments-and-electronic-music-production/927386-hardware-additive-synths.html
+
+https://forum.vintagesynth.com/viewtopic.php?t=44456
+
+https://www.sequencer.de/synthesizer/threads/beste-additive-synthesizer.94914/
+
+## Famous Samplers
+
+https://www.factmag.com/2016/09/15/15-samplers-that-shaped-modern-music/
+
+https://www.musicradar.com/news/4-iconic-samplers
+
+https://www.musicradar.com/news/tech/the-10-most-important-hardware-samplers-in-history-361471
+
+https://musictech.com/features/7-iconic-producers-who-changed-sampling/
+
+https://articles.roland.com/a-history-of-roland-samplers/
